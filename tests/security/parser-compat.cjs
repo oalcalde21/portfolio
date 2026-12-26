@@ -18,7 +18,7 @@ const root = process.cwd();
 const evidence = path.resolve(evidenceDirectory);
 const baselineFile = path.join(evidence, "baseline.json");
 const version = tailwindRequire("postcss-selector-parser/package.json").version;
-assert.equal(version, mode === "record" ? "6.1.4" : "7.1.6");
+assert.equal(version, mode === "record" ? "6.1.4" : "7.1.8");
 assert.equal(require("tailwindcss/package.json").version, "3.4.19");
 assert.equal(require("postcss-nested/package.json").version, "6.2.0");
 
