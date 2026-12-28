@@ -28,6 +28,11 @@ export const Experience = () => {
 // Work experience data - ordered from most recent to oldest
 const experience = [
   {
+    title: "Advice",
+    location: "Uruguay",
+    tech: ["IT Operations", "Incident Management", "Vendor Management", "Process Improvement"],
+  },
+  {
     title: "AltasWeb",
     location: "Uruguay",
     tech: ["React", "Vite", "Tailwind CSS", "Supabase / PostgreSQL", "Git / GitHub", "Vercel", "PowerShell"],
