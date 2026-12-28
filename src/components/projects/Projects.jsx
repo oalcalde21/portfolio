@@ -63,7 +63,7 @@ const projects = [
   },
   {
     title: "CFR Estudio",
-    imgSrc: "project-imgs/cfrestudio.png",
+    imgSrc: "/project-imgs/cfr-estudio-2026.webp",
     projectLink: "https://cfrestudio.com/",
     tech: ["React", "CSS"],
   },
