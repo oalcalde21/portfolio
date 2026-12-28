@@ -13,6 +13,7 @@
 
 // Maps company names to their translation keys
 const expKeys = {
+  "Advice": { title: "expAdviceTitle", pos: "expAdvicePos", time: "expAdviceTime", desc: "expAdviceDesc", desc2: "expAdviceDesc2" },
   "AltasWeb": { title: "expAltasTitle", pos: "expAltasPos", time: "expAltasTime", desc: "expAltasDesc", desc2: "expAltasDesc2" },
   "Urudata": { title: "expUruTitle", pos: "expUruPos", time: "expUruTime", desc: "expUruDesc" },
   "HYC Hardware": { title: "expHycTitle", pos: "expHycPos", time: "expHycTime", desc: "expHycDesc" },
@@ -23,6 +24,9 @@ const expKeys = {
 
 // Maps tech names to their translation keys
 const techKeys = {
+  "IT Operations": "techITOperations",
+  "Incident Management": "techIncidentManagement",
+  "Process Improvement": "techProcessImprovement",
   "ITIL": "techITIL",
   "English Support": "techEnglish",
   "Fast Adaptation": "techAdaptation",

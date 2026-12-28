@@ -57,9 +57,9 @@ const projects = [
   },
   {
     title: "Plenitud Fit",
-    imgSrc: "project-imgs/plenitud.png",
-    projectLink: "https://plenitudfit.com.uy",
-    tech: ["React", "CSS"],
+    imgSrc: "/project-imgs/plenitud-2026.webp",
+    projectLink: "https://www.plenitudfit.com.uy/",
+    tech: ["React", "Vite", "Tailwind CSS", "Motion"],
   },
   {
     title: "CFR Estudio",
