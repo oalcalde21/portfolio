@@ -75,7 +75,9 @@ export default function Document() {
 
         {/* Canonical URL */}
         <link rel="canonical" href="https://oscaralcalde.vercel.app/" />
-        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48" />
+        <link rel="icon" type="image/png" href="/favicon-32x32.png?v=2" sizes="32x32" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
         {/* Structured Data - Person Schema */}
